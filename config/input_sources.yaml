@@ -1,0 +1,4 @@
+applications:
+  - name: candidate
+    path: 'C:\Users\kloo\Desktop\my-siem\candidate\candlogs.log'
+    parser: candiparser
