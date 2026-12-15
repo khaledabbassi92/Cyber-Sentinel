@@ -19,7 +19,7 @@ class Sentinel:
             
     def read_log_files(self, files_paths: list):
         
-    pass
+        pass
     def parse_log_files(self, files : list):
         pass
 
