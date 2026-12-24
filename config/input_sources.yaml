@@ -1,4 +1,4 @@
+# Paths are relative to this configuration file unless absolute.
 applications:
-  - name: candidate
-    path: 'C:\Users\kloo\Desktop\my-siem\candidate\candlogs.log'
-    parser: candiparser
+  - name: system
+    path: ../logs/system.log
