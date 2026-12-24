@@ -1,4 +1,4 @@
-# Cyber-Sentinel
+# Cyber-Sentinel 
 
 **Cyber-Sentinel** is a lightweight, configuration-driven log collection and detection prototype. Version **1.0.0** provides a working baseline for ingesting application logs, normalizing events, applying simple detection rules, and exporting a JSON report.
 
